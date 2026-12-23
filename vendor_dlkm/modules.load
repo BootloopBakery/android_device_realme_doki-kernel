@@ -64,3 +64,4 @@ imgsensor_isp6s.ko
 mainaf.ko
 zsmalloc.ko
 zram.ko
+sc8547_voocphy.ko
